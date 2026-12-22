@@ -1,0 +1,6 @@
+{
+  "name": "Retail sales ETL",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12",
+  "hostRequirements": { "cpus": 2 },
+  "postCreateCommand": "pip install --user uv && uv sync --locked"
+}

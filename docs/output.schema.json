@@ -1,0 +1,103 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Cleaned retail sales row",
+  "description": "One row per Sale YYYYMM, Customer, Province, Brand SKU Id.",
+  "type": "object",
+  "properties": {
+    "Sale YYYYMM": {
+      "type": "string",
+      "description": "First day of the sales month",
+      "format": "date"
+    },
+    "Customer": {
+      "type": "string",
+      "description": "Customer group name"
+    },
+    "Province": {
+      "type": "string",
+      "description": "Province, or Export or Unknown"
+    },
+    "Brand Category": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Product category, e.g. Vodka"
+    },
+    "Brand Segment": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Price segment, e.g. Premium"
+    },
+    "Brand Supplier/Manufacturer": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Supplier name; TBC when not yet known"
+    },
+    "Brand Group": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Umbrella brand"
+    },
+    "Brand SKU Id": {
+      "type": "integer",
+      "description": "Product identifier"
+    },
+    "Brand Name": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Short product name"
+    },
+    "Brand Name (Full)": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Product name including its size"
+    },
+    "Brand Volume": {
+      "type": "number",
+      "description": "Container volume in litres"
+    },
+    "Brand Pack Type": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Container type, e.g. Bottle"
+    },
+    "Qty": {
+      "type": "integer",
+      "description": "Units sold; negative for returns"
+    },
+    "Total Value Excl": {
+      "type": "number",
+      "description": "Sales value in rand excluding VAT; negative for credits"
+    }
+  },
+  "required": [
+    "Sale YYYYMM",
+    "Customer",
+    "Province",
+    "Brand Category",
+    "Brand Segment",
+    "Brand Supplier/Manufacturer",
+    "Brand Group",
+    "Brand SKU Id",
+    "Brand Name",
+    "Brand Name (Full)",
+    "Brand Volume",
+    "Brand Pack Type",
+    "Qty",
+    "Total Value Excl"
+  ],
+  "additionalProperties": false
+}

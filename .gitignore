@@ -1,0 +1,29 @@
+# Environments and caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+dist/
+
+# Data never goes into Git, wherever it is saved
+*.xlsx
+*.xls
+*.csv
+*.pdf
+*.pptx
+*.parquet
+*.report.json
+*.zip
+demo/
+private/
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Operating system
+.DS_Store
+Thumbs.db
